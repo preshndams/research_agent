@@ -1,0 +1,9 @@
+{
+    "dependencies": ["."],
+    "graphs": {
+        "create_analysts": "research_agent.creating_analysts:graph",
+        "answer_questions": "research_agent.answering_questions:question_answer_graph",
+        "agent": "research_agent.agent:graph"
+    },
+    "env": ".env"
+}
